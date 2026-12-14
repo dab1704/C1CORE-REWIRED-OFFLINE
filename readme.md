@@ -7,7 +7,7 @@ Built by **Team C1CORE** at BMS Institute of Technology and Management, Bengalur
 	
 Live demo	https://nabz-egua.onrender.com (free hosting: the first load after idle can take about a minute)
 Demo video (2 min)	add link here
-Source	this repository
+Source	this repository.
 ## UI/UX walkthrough
 
 The prototype screenshots below use synthetic cases.
